@@ -1,0 +1,17 @@
+[
+  { "id": 1, "title": "Solana Smart Contract Testing Prompts", "description": "Best AI prompts for testing Solana smart contracts against common vulnerabilities" },
+  { "id": 2, "title": "Anchor Framework Debugging Prompts", "description": "Optimized prompts for debugging common Solana Anchor program issues" },
+  { "id": 3, "title": "Rust PDA Structure Prompts", "description": "Effective prompts for working with Solana's Program Derived Addresses" },
+  { "id": 4, "title": "Token Minting & Distribution Prompts", "description": "Top prompts for creating and distributing SPL tokens on Solana" },
+  { "id": 5, "title": "Transaction Fee Optimization Prompts", "description": "AI prompts to reduce compute fees in Solana transactions" },
+  { "id": 6, "title": "Solana Wallet Integration Prompts", "description": "Key prompts for Phantom and Backpack wallet integrations" },
+  { "id": 7, "title": "Solana CPI Invocation Prompts", "description": "Cross-Program Invocation patterns and examples for developers" },
+  { "id": 8, "title": "Solana Account Structure Prompts", "description": "Patterns for optimal Solana account design and storage" },
+  { "id": 9, "title": "Rust SIMD Optimization Prompts", "description": "Prompt templates for SIMD-accelerated Rust code on Solana" },
+  { "id": 10, "title": "Solana Client Development Prompts", "description": "Essential prompts for web3.js and anchor-js client development" },
+  { "id": 11, "title": "Solana Token Swap Prompt Templates", "description": "Reference prompts for Raydium clone scripts and Jupiter integrations" },
+  { "id": 12, "title": "Solana Program Security Auditing Prompts", "description": "Critical prompts for auditing Solana smart contracts" },
+  { "id": 13, "title": "Simulator Testing Patterns", "description": "Prompts for Solana BPF simulator workflows" },
+  { "id": 14, "title": "Solana Validator Monitoring Prompts", "description": "Reference prompts for validator health monitoring" },
+  { "id": 15, "title": "DeFi Yield Strategy Analysis", "description": "Analytical prompts for Solana-based DeFi protocols" }
+]
